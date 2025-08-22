@@ -15,4 +15,4 @@ htmlcov/
 .idea/
 # --- OS junk ---
 .DS_Store
-Thumbs.db
+Thumbs.db.idea/
