@@ -1,0 +1,4 @@
+# --- REQUIREMENTS ---
+pytest
+pandas
+matplotlib
