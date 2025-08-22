@@ -1,4 +1,4 @@
-# --- BLACK-SCHOLES OPTION PRICING (MINI PROJECT) ---
+# BLACK-SCHOLES OPTION PRICING (MINI PROJECT)
 A Python implementation of the **Black–Scholes–Merton model** for European options,
 extended with **continuous dividend yield**.  
 
